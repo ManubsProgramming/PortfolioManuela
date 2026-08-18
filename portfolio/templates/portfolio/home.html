@@ -1,0 +1,575 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1"
+    >
+
+    <meta
+        name="description"
+        content="Desenvolvimento Full Stack de sites, sistemas e APIs."
+    >
+
+    <title>Manuela.dev | Desenvolvimento Full Stack</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="{% static 'portfolio/css/style.css' %}"
+    >
+</head>
+
+<body>
+    <div class="page-glow page-glow--one"></div>
+    <div class="page-glow page-glow--two"></div>
+
+    <header class="site-header" id="inicio">
+        <div class="container nav-wrap">
+            <a
+                class="brand"
+                href="#inicio"
+                aria-label="Manuela.dev, início"
+            >
+                <span class="brand-mark">&lt;/&gt;</span>
+
+                <span>
+                    Manuela<span>.dev</span>
+                </span>
+            </a>
+
+            <button
+                class="menu-button"
+                type="button"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav
+                class="nav"
+                aria-label="Navegação principal"
+            >
+                <a href="#inicio">Início</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#projetos">Projetos</a>
+                <a href="#processo">Como trabalho</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <a
+                class="button button--small nav-cta"
+                href="#contato"
+            >
+                Solicitar orçamento
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Apresentação -->
+
+        <section class="hero section">
+            <div class="container hero-grid">
+                <div class="hero-copy reveal">
+                    <span class="eyebrow">
+                        <i></i>
+                        Disponível para novos projetos
+                    </span>
+
+                    <h1>
+                        Transformo ideias em
+                        <span>experiências digitais.</span>
+                    </h1>
+
+                    <h2>Desenvolvimento Full Stack</h2>
+
+                    <p>
+                        Sites e sistemas modernos, rápidos e
+                        pensados para gerar resultados para o
+                        seu negócio.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a
+                            class="button"
+                            href="#projetos"
+                        >
+                            Conheça meus projetos
+                            <b>→</b>
+                        </a>
+
+                        <a
+                            class="button button--ghost"
+                            href="#contato"
+                        >
+                            Solicitar orçamento
+                        </a>
+                    </div>
+
+                    <div
+                        class="trust-bar"
+                        aria-label="Diferenciais"
+                    >
+                        <span>⚡ Sites rápidos</span>
+                        <i></i>
+
+                        <span>⌁ Código limpo</span>
+                        <i></i>
+
+                        <span>◉ Suporte próximo</span>
+                    </div>
+                </div>
+
+                <div
+                    class="hero-art reveal"
+                    aria-label="Ilustração de desenvolvimento"
+                >
+                    <div class="orbit orbit--one"></div>
+                    <div class="orbit orbit--two"></div>
+
+                    <div class="code-window">
+                        <div class="window-top">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+
+                            <small>portfolio.py</small>
+                        </div>
+
+                        <div class="code-body">
+                            <div class="code-sidebar"></div>
+
+                            <div class="lines">
+                                <i class="line l1"></i>
+                                <i class="line l2"></i>
+                                <i class="line l3"></i>
+                                <i class="line l4"></i>
+                                <i class="line l5"></i>
+                                <i class="line l6"></i>
+                                <i class="line l7"></i>
+                                <i class="line l8"></i>
+                                <i class="line l9"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div
+                        class="floating-card floating-card--api"
+                    >
+                        <b>{...}</b>
+                        <span>API</span>
+                    </div>
+
+                    <div
+                        class="floating-card floating-card--chart"
+                    >
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                    </div>
+
+                    <div class="database">
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                    </div>
+
+                    <div class="cube"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Serviços -->
+
+        <section class="section" id="servicos">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="eyebrow">
+                        Soluções digitais
+                    </span>
+
+                    <h2>Como posso ajudar</h2>
+
+                    <p>
+                        Tecnologia sob medida para tirar sua
+                        ideia do papel e apoiar o crescimento
+                        do seu negócio.
+                    </p>
+                </div>
+
+                <div class="service-grid">
+                    <article class="service-card reveal">
+                        <div class="service-icon">◎</div>
+                        <span>01</span>
+
+                        <h3>Desenvolvimento Web</h3>
+
+                        <p>
+                            Sites e aplicações modernas,
+                            responsivas e otimizadas para
+                            oferecer a melhor experiência.
+                        </p>
+
+                        <a href="#contato">
+                            Quero um site
+                            <b>→</b>
+                        </a>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <div class="service-icon">⚙</div>
+                        <span>02</span>
+
+                        <h3>Sistemas sob medida</h3>
+
+                        <p>
+                            Soluções personalizadas para
+                            automatizar processos, organizar
+                            dados e impulsionar seu negócio.
+                        </p>
+
+                        <a href="#contato">
+                            Quero um sistema
+                            <b>→</b>
+                        </a>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <div class="service-icon">⌘</div>
+                        <span>03</span>
+
+                        <h3>APIs e integrações</h3>
+
+                        <p>
+                            Integração com serviços externos
+                            e desenvolvimento de APIs seguras
+                            e escaláveis.
+                        </p>
+
+                        <a href="#contato">
+                            Quero integrar
+                            <b>→</b>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projetos -->
+
+        <section
+            class="section projects-section"
+            id="projetos"
+        >
+            <div class="container">
+                <div
+                    class="section-heading section-heading--row reveal"
+                >
+                    <div>
+                        <span class="eyebrow">
+                            Portfólio selecionado
+                        </span>
+
+                        <h2>Projetos em destaque</h2>
+                    </div>
+
+                    <p>
+                        Cada projeto une estratégia, design e
+                        código para resolver um problema real.
+                    </p>
+                </div>
+
+                <div class="project-grid">
+                    {% for projeto in projetos %}
+                        <article class="project-card reveal">
+                            <div class="project-image">
+                                {% if projeto.imagem %}
+                                    <img
+                                        src="{{ projeto.imagem.url }}"
+                                        alt="Imagem do projeto {{ projeto.titulo }}"
+                                    >
+                                {% else %}
+                                    <div class="project-placeholder">
+                                        <span>&lt;/&gt;</span>
+                                    </div>
+                                {% endif %}
+
+                                <span class="project-tag">
+                                    Projeto Full Stack
+                                </span>
+                            </div>
+
+                            <div class="project-content">
+                                <h3>
+                                    {{ projeto.titulo }}
+                                </h3>
+
+                                <p>
+                                    {{ projeto.descricao|truncatewords:24 }}
+                                </p>
+
+                                <div class="tech-list">
+                                    <span>
+                                        {{ projeto.tecnologias }}
+                                    </span>
+                                </div>
+
+                                <div class="project-links">
+                                    {% if projeto.link_projeto %}
+                                        <a
+                                            href="{{ projeto.link_projeto }}"
+                                            target="_blank"
+                                            rel="noopener"
+                                        >
+                                            Ver projeto ↗
+                                        </a>
+                                    {% endif %}
+
+                                    {% if projeto.link_github %}
+                                        <a
+                                            href="{{ projeto.link_github }}"
+                                            target="_blank"
+                                            rel="noopener"
+                                        >
+                                            Ver código ↗
+                                        </a>
+                                    {% endif %}
+                                </div>
+                            </div>
+                        </article>
+                    {% empty %}
+                        <div class="empty-projects reveal">
+                            <span>&lt;/&gt;</span>
+
+                            <h3>
+                                Seus melhores projetos
+                                aparecerão aqui
+                            </h3>
+
+                            <p>
+                                Cadastre um projeto no painel
+                                administrativo e marque a
+                                opção “destaque”.
+                            </p>
+                        </div>
+                    {% endfor %}
+                </div>
+            </div>
+        </section>
+
+        <!-- Processo de trabalho -->
+
+        <section class="section" id="processo">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="eyebrow">
+                        Do planejamento à entrega
+                    </span>
+
+                    <h2>Como trabalho</h2>
+                </div>
+
+                <div class="process-grid">
+                    <article class="process-item reveal">
+                        <b>01</b>
+
+                        <h3>Entendimento</h3>
+
+                        <p>
+                            Conversamos sobre sua ideia,
+                            objetivos e necessidades.
+                        </p>
+                    </article>
+
+                    <article class="process-item reveal">
+                        <b>02</b>
+
+                        <h3>Planejamento</h3>
+
+                        <p>
+                            Defino arquitetura, tecnologias,
+                            etapas e prioridades.
+                        </p>
+                    </article>
+
+                    <article class="process-item reveal">
+                        <b>03</b>
+
+                        <h3>Desenvolvimento</h3>
+
+                        <p>
+                            Transformo o plano em código com
+                            qualidade e testes.
+                        </p>
+                    </article>
+
+                    <article class="process-item reveal">
+                        <b>04</b>
+
+                        <h3>Entrega e suporte</h3>
+
+                        <p>
+                            Publico a solução e acompanho seus
+                            primeiros resultados.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Formulário de contato -->
+
+        <section
+            class="section contact-section"
+            id="contato"
+        >
+            <div class="container contact-grid">
+                <div class="contact-copy reveal">
+                    <span class="eyebrow">
+                        Vamos conversar
+                    </span>
+
+                    <h2>
+                        Vamos criar algo incrível juntos?
+                    </h2>
+
+                    <p>
+                        Conte-me sobre seu projeto. Responderei
+                        com os próximos passos e uma proposta
+                        adequada ao que você precisa.
+                    </p>
+
+                    <div class="contact-points">
+                        <span>
+                            <b>01</b>
+                            Atendimento próximo e transparente
+                        </span>
+
+                        <span>
+                            <b>02</b>
+                            Soluções alinhadas ao seu objetivo
+                        </span>
+
+                        <span>
+                            <b>03</b>
+                            Código organizado e sustentável
+                        </span>
+                    </div>
+                </div>
+
+                <div class="form-card reveal">
+                    {% if messages %}
+                        {% for message in messages %}
+                            <div class="success-message">
+                                {{ message }}
+                            </div>
+                        {% endfor %}
+                    {% endif %}
+
+                    {% if form.non_field_errors %}
+                        <div class="form-errors">
+                            {% for error in form.non_field_errors %}
+                                <small>{{ error }}</small>
+                            {% endfor %}
+                        </div>
+                    {% endif %}
+
+                    <form
+                        method="post"
+                        action="#contato"
+                        novalidate
+                    >
+                        {% csrf_token %}
+
+                        <div class="form-grid">
+                            {% for field in form %}
+                                <div
+                                    class="field {% if field.name == 'mensagem' %}field--full{% endif %}"
+                                >
+                                    <label
+                                        for="{{ field.id_for_label }}"
+                                    >
+                                        {{ field.label }}
+                                    </label>
+
+                                    {{ field }}
+
+                                    {% if field.help_text %}
+                                        <small class="help-text">
+                                            {{ field.help_text }}
+                                        </small>
+                                    {% endif %}
+
+                                    {% for error in field.errors %}
+                                        <small class="field-error">
+                                            {{ error }}
+                                        </small>
+                                    {% endfor %}
+                                </div>
+                            {% endfor %}
+                        </div>
+
+                        <button
+                            class="button form-button"
+                            type="submit"
+                        >
+                            Enviar solicitação
+                            <b>→</b>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+
+    <footer class="footer">
+        <div class="container footer-wrap">
+            <a class="brand" href="#inicio">
+                <span class="brand-mark">
+                    &lt;/&gt;
+                </span>
+
+                <span>
+                    Manuela<span>.dev</span>
+                </span>
+            </a>
+
+            <p>
+                Desenvolvimento Full Stack com estratégia,
+                cuidado e código.
+            </p>
+
+            <span>
+                © {% now "Y" %} Manuela.dev
+            </span>
+        </div>
+    </footer>
+
+    <script
+        src="{% static 'portfolio/js/main.js' %}"
+    ></script>
+</body>
+</html>
